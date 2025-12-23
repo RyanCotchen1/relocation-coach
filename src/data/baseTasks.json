@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    { "id": "book-movers", "label": "Book movers / truck", "category": "Moving", "timeline": -7, "notes": "Compare quotes and availability" },
+    { "id": "declutter", "label": "Declutter & donate items", "category": "Pre-move", "timeline": -30 },
+    { "id": "change-address", "label": "Change address with USPS", "category": "Admin", "timeline": -5, "url": "https://www.usps.com/manage/forward.htm" },
+    { "id": "update-banks", "label": "Update banks and subscriptions", "category": "Admin", "timeline": -3 }
+  ]
+}

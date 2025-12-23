@@ -1,0 +1,8 @@
+{
+  "tasks": [
+    { "id": "transfer-registration", "label": "Vehicle registration transfer", "category": "DMV", "timeline": 30, "condition": "hasCar" },
+    { "id": "pet-vet", "label": "Find a new vet and transfer records", "category": "Pets", "timeline": -14, "condition": "pets" },
+    { "id": "set-home-office", "label": "Set up home office / internet plans", "category": "Home", "timeline": -10, "condition": "remoteWorker" },
+    { "id": "buy-new-car", "label": "Consider vehicle needs", "category": "Moving", "timeline": -20, "condition": "hasCar" }
+  ]
+}

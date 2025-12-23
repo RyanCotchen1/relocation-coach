@@ -1,0 +1,19 @@
+{
+  "utilityTasks": [
+    { "id": "xcel-service", "label": "Set up Xcel Energy (electric)", "category": "Utilities", "timeline": -3, "url": "https://www.xcelenergy.com" },
+    { "id": "denver-water", "label": "Set up Denver Water", "category": "Utilities", "timeline": -3, "url": "https://www.denverwater.org" }
+  ],
+  "dmvTasks": [
+    { "id": "co-license", "label": "Transfer driver's license to CO", "category": "DMV", "timeline": 30, "url": "https://dmv.colorado.gov" },
+    { "id": "co-registration", "label": "Register vehicle in CO", "category": "DMV", "timeline": 30 }
+  ],
+  "localTasks": [
+    { "id": "find-gym", "label": "Find a local gym or fitness center", "category": "Local", "timeline": -7 },
+    { "id": "grocery-search", "label": "Locate nearby grocery stores and markets", "category": "Local", "timeline": -7 }
+  ],
+  "resources": [
+    { "label": "Official Denver Gov", "url": "https://www.denvergov.org" },
+    { "label": "RTD Transit", "url": "https://www.rtd-denver.com" },
+    { "label": "Reddit: r/Denver", "url": "https://www.reddit.com/r/Denver/" }
+  ]
+}
